@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 352 272" fill="none">
+  <defs>
+    <linearGradient id="top" x1="0" y1="0" x2=".87" y2=".6">
+      <stop stop-color="#f4eaff"/><stop offset=".55" stop-color="#dcc5ff"/><stop offset="1" stop-color="#c29af4"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2=".85" y2="1">
+      <stop stop-color="#c6a3fa"/><stop offset=".5" stop-color="#ae82e8"/><stop offset="1" stop-color="#8054b3"/>
+    </linearGradient>
+    <linearGradient id="side" x1=".2" y1="0" x2=".9" y2=".95">
+      <stop stop-color="#9162c6"/><stop offset=".6" stop-color="#71469e"/><stop offset="1" stop-color="#442669"/>
+    </linearGradient>
+    <linearGradient id="tape" x1="0" y1="0" x2=".1" y2="1">
+      <stop stop-color="#7442ad"/><stop offset="1" stop-color="#52317c"/>
+    </linearGradient>
+    <linearGradient id="crease">
+      <stop stop-color="#8347b7" stop-opacity="0"/><stop offset=".52" stop-color="#fbeeff" stop-opacity=".5"/><stop offset="1" stop-color="#663c86" stop-opacity=".08"/>
+    </linearGradient>
+    <radialGradient id="shade" cx="0" cy=".88" r=".78">
+      <stop stop-color="#261432"/><stop offset=".72" stop-color="#321347" stop-opacity=".5"/><stop offset="1" stop-color="#34124f" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="paper"><feTurbulence baseFrequency=".89" numOctaves="3" stitchTiles="stitch" type="fractalNoise"/></filter>
+    <path id="outline" d="M2 52Q2 47 7 45L110 3Q115 1 120 3L223 45Q228 47 228 52V160Q228 165 223 167L120 212Q115 214 110 212L7 167Q2 165 2 160Z"/>
+    <clipPath id="shape"><use xlink:href="#outline"/></clipPath>
+    <g id="box" clip-path="url(#shape)">
+      <path fill="url(#side)" d="M0 0H230V216H0Z"/>
+      <path fill="url(#face)" d="M0 0H115V216H0Z"/>
+      <path fill="url(#top)" d="M0 0H230V47L119 93Q115 94.5 111 93L0 47Z"/>
+      <path d="M2 47L110 92Q115 94 120 92L228 47" stroke="#f9eaff" opacity=".56" stroke-width="1.4"/>
+      <path d="M59 24L171 71" stroke="#784aaf" stroke-width="1.15"/>
+      <path d="M58 25L170 72" stroke="#fef9ff" opacity=".66"/>
+      <path d="M43 65L156 18L188 31L75 78Z" fill="#9561d4"/>
+      <path d="M43 65L75 78V118L71 114L67 115L63 111L59 112L55 108L51 109L47 105L43 106Z" fill="url(#tape)"/>
+      <path d="M43 65L75 78" stroke="#dbbdff" stroke-width="1.7"/>
+      <path d="M110 93H120V215H110Z" fill="url(#crease)" opacity=".45"/>
+      <g transform="matrix(1 .43 0 1 15 120)" fill="#432361">
+        <rect width="49" height="30" rx="2.5" fill="#f2eaff" fill-opacity=".9"/>
+        <path d="M5 5H7V21H5ZM9 5H10V21H9ZM12 5H15V21H12ZM17 5H18V21H17ZM20 5H22V21H20ZM25 5H26V21H25ZM28 5H31V21H28ZM33 5H34V21H33ZM36 5H38V21H36ZM39 5H40V21H39ZM42 5H44V21H42Z"/>
+        <path d="M5 24H38M40 24H44" stroke="#442266"/>
+      </g>
+      <g stroke="#d6b4ff" opacity=".86" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1 -.43 0 1 179 138)">
+        <path d="M0 28H32M8 21V1M2 8L8 1L14 8M24 21V1M18 8L24 1L30 8"/>
+      </g>
+      <path filter="url(#paper)" opacity=".105" d="M0 0H230V215H0Z"/>
+      <use xlink:href="#outline" stroke="#f7eaff" stroke-opacity=".19" stroke-width="1.7"/>
+    </g>
+  </defs>
+  <g transform="translate(107 4)">
+    <use xlink:href="#box"/>
+    <use xlink:href="#outline" fill="url(#shade)"/>
+  </g>
+  <use xlink:href="#box" transform="translate(14 111) scale(.725)"/>
+</svg>

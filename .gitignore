@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.DS_Store
+.vercel/
+*.local
+*.log
+
+test-results/
+playwright-report/
+.env
+.env.*
+
+# Local planning notes from the original design checkpoint
+design-review.md

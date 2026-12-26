@@ -1,0 +1,7 @@
+test-results/
+playwright-report/
+dist/
+design-review.md
+.git/
+.env*
+*.log
